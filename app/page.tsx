@@ -6,7 +6,7 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden bg-[linear-gradient(120deg,_#fff0ed_0%,_#fff0e4_20%,_#fff8dc_40%,_#e9f2df_60%,_#e5f1f3_80%,_#ece9f5_100%)] text-[#173b35]">
       <header className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-10">
         <Link href="/" aria-label="Gigabyte home" className="flex items-center gap-3">
-          <Image src="/new-gig.png" alt="" width={42} height={42} priority />
+          <Image src="../public/new-gig.png" alt="" width={42} height={42} priority />
           <span className="text-lg font-extrabold">Gigabyte</span>
         </Link>
         <nav aria-label="Main navigation" className="flex items-center gap-5 text-sm font-semibold">
@@ -43,7 +43,7 @@ export default function Home() {
           <div className="relative overflow-hidden rounded-[2rem] bg-[#164b40] p-6 text-white shadow-[0_28px_60px_rgba(23,59,53,0.2)] sm:p-9">
             <div className="flex items-center justify-between border-b border-white/20 pb-5">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#b8e7c5]">Your experience</span>
-              <Image src="/new-gig.png" alt="Gigabyte" width={42} height={42} />
+              <Image src="../public/new-gig.png" alt="Gigabyte" width={42} height={42} />
             </div>
             <div className="py-8 sm:py-10">
               <p className="text-sm font-medium text-white/70">A few things you can share</p>
