@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Gigabyte Feedback - Scan Me</title>
+    <style>
+      :root { color-scheme: light; --ink:#173b35; --muted:#526a63; --accent:#df664e; --paper:#f7f6ef; --line:#d8ded5; }
+      * { box-sizing:border-box; }
+      @page { size:A5 portrait; margin:0; }
+      html, body { min-height:100%; margin:0; }
+      body { display:grid; justify-items:center; align-content:start; gap:16px; padding:24px 12px; background:#e9ede8; color:var(--ink); font-family:Arial,Helvetica,sans-serif; }
+      .print-button { border:0; border-radius:6px; padding:12px 18px; background:var(--ink); color:#fff; font:inherit; font-weight:700; cursor:pointer; }
+      .sheet { position:relative; display:flex; width:min(148mm,calc(100vw - 24px)); min-height:210mm; flex-direction:column; align-items:center; overflow:hidden; padding:13mm 12mm 11mm; background:var(--paper); box-shadow:0 18px 50px rgb(23 59 53 / 16%); text-align:center; }
+      .sheet::before { position:absolute; inset:6mm; border:1px solid var(--line); content:""; pointer-events:none; }
+      .brand { display:flex; align-items:center; gap:10px; margin-top:1mm; font-size:12pt; font-weight:800; letter-spacing:.14em; }
+      .brand img { display:block; width:12mm; height:12mm; border-radius:2.5mm; }
+      .eyebrow { margin:10mm 0 0; color:var(--accent); font-size:8pt; font-weight:800; letter-spacing:.2em; text-transform:uppercase; }
+      .qr-frame { display:grid; width:67mm; height:67mm; flex:0 0 auto; place-items:center; margin-top:9mm; border:1.2mm solid var(--ink); background:#fff; }
+      .qr-frame img { display:block; width:61mm; height:61mm; image-rendering:pixelated; }
+      h1 { max-width:112mm; margin:5mm 0 0; color:var(--ink); font-family:Georgia,"Times New Roman",serif; font-size:44pt; font-weight:700; line-height:1.05; }
+      h1 span { color:var(--accent); font-style:italic; }
+      .invitation { max-width:100mm; margin:4mm 0 0; color:var(--muted); font-size:11pt; line-height:1.55; }
+      .footer { width:100%; margin-top:auto; padding-top:6mm; border-top:1px solid var(--line); color:var(--muted); font-family:Georgia,"Times New Roman",serif; font-size:12pt; font-style:italic; }
+      @media (max-width:480px) { .sheet { min-height:210mm; padding-right:10mm; padding-left:10mm; } h1 { font-size:clamp(34pt,10vw,44pt); } }
+      @media print { html,body { width:148mm; height:210mm; min-height:0; padding:0; background:#fff; } .print-button { display:none; } .sheet { width:148mm; height:210mm; min-height:0; box-shadow:none; print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
+    </style>
+  </head>
+  <body>
+    <button class="print-button" type="button" onclick="window.print()">Print A5 sign</button>
+    <main class="sheet" aria-label="Gigabyte feedback QR code sign">
+      <div class="brand"><img src="../public/new-gig.png"Gigabyte logo"><span>GIGABYTE</span></div>
+      <p class="eyebrow">Customer feedback</p>
+      <div class="qr-frame"><img src="../public/gigabyte-feedback-form-qr.png" alt="QR code opening the Gigabyte feedback form" width="1000" height="1000"></div>
+      <h1>Scan <span>me</span></h1>
+      <p class="invitation">Open our feedback form and tell us how we did.</p>
+      <p class="footer">Thank you for helping us do better.</p>
+    </main>
+  </body>
+</html>
